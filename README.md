@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/THUNLP-MT/ExtAgents">🌐 Github</a> |
-  <a href="https://arxiv.org/abs/2505.21471">📖 Paper</a> |
+  <a href="https://aclanthology.org/2026.acl-long.468/">📖 Paper</a> |
   <a href="https://huggingface.co/datasets/zhennan1/ExtAgents">🤗 Data</a>
 </p>
 
@@ -127,9 +127,11 @@ bash scripts/eval_zh.sh /path/to/your/output_dir
 If you find this project helpful, please cite it as follows:
 
 ```bibtex
-@article{liu2025extagents,
-  title={Scaling External Knowledge Input Beyond The Context Length of LLMs via Multi-Agent Collaboration},
-  author={Zijun Liu and Zhennan Wan and Peng Li and Ming Yan and Ji Zhang and Fei Huang and Yang Liu},
-  year={2025}
+@inproceedings{liu-etal-2026-scaling-external,
+  title={Scaling External Knowledge Input Beyond Context Windows of {LLM}s via Multi-Agent Collaboration},
+  author={Liu, Zijun and Wan, Zhennan and Li, Peng and Yan, Ming and Huang, Fei and Liu, Yang},
+  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages={10284--10314},
+  year={2026}
 }
 ```
